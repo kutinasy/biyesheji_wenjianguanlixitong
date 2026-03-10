@@ -49,5 +49,5 @@ powershell -ExecutionPolicy Bypass -File D:\毕设\deploy\windows\scripts\e2e-sm
   - `designer01 -> DESIGNER`
   - `liaison01 -> PROJECT_LIAISON`
 
-详细答辩流程见：[docs/demo-runbook.md](/D:/毕设/docs/demo-runbook.md)
+
 
