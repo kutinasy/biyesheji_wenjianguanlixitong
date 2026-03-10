@@ -1,0 +1,48 @@
+
+> frontend@0.0.0 dev
+> vite --host 127.0.0.1 --port 5173
+
+
+  [32m[1mVITE[22m v5.4.19[39m  [2mready in [0m[1m572[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m16:44:23[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m16:47:19[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue, /src/views/files/FileCenterView.vue?vue&type=style&index=0&scoped=82cbd04f&lang.css[22m
+[2m16:49:30[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue, /src/views/files/FileCenterView.vue?vue&type=style&index=0&scoped=82cbd04f&lang.css[22m
+[2m16:50:08[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m17:14:32[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/DashboardView.vue, /src/views/workflow/ProgressView.vue, /src/views/reports/ProjectReportView.vue, /src/views/reports/SecurityReportView.vue, /src/views/admin/AdminAuditsView.vue, /src/views/admin/AdminOpsView.vue[22m
+[2m17:15:09[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/admin/AdminOpsView.vue[22m
+[2m17:39:01[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/LoginView.vue[22m
+[2m17:40:43[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/LoginView.vue?vue&type=style&index=0&scoped=45f5edd7&lang.css, /src/views/LoginView.vue[22m
+[2m18:56:14[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/PdfPreview.vue, /src/components/PdfPreview.vue?vue&type=style&index=0&scoped=a5f16df2&lang.css[22m
+[2m18:56:37[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/PdfPreview.vue, /src/components/PdfPreview.vue?vue&type=style&index=0&scoped=a5f16df2&lang.css[22m
+[2m18:57:04[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/PdfPreview.vue, /src/components/PdfPreview.vue?vue&type=style&index=0&scoped=a5f16df2&lang.css[22m
+[2m19:04:24[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/PdfPreview.vue, /src/components/PdfPreview.vue?vue&type=style&index=0&scoped=a5f16df2&lang.css[22m
+[2m19:04:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/PdfPreview.vue, /src/components/PdfPreview.vue?vue&type=style&index=0&scoped=a5f16df2&lang.css[22m
+[2m19:12:15[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue, /src/views/files/FileCenterView.vue?vue&type=style&index=0&scoped=82cbd04f&lang.css[22m
+[2m19:18:09[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue, /src/views/files/FileCenterView.vue?vue&type=style&index=0&scoped=82cbd04f&lang.css[22m
+[2m19:42:05[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue, /src/views/workflow/FeedbackView.vue[22m
+[2m19:43:09[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m19:43:52[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m19:44:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m19:44:15[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m19:44:24[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m19:44:45[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m19:44:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m19:45:11[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m20:45:00[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/workflow/FeedbackView.vue[22m
+[2m21:08:01[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/workflow/ApprovalView.vue[22m
+[2m21:08:01[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/workflow/CollabView.vue[22m
+[2m21:08:01[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/workflow/FeedbackView.vue[22m
+[2m21:08:01[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/workflow/ProgressCollabDetailView.vue[22m
+[2m21:08:01[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/workflow/ShareView.vue[22m
+[2m21:16:18[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue, /src/views/workflow/FeedbackView.vue[22m
+[2m21:16:32[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m21:16:45[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m21:16:54[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m21:17:10[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m21:21:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/admin/AdminUsersView.vue[22m
+[2m21:22:33[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/router/index.ts[22m
+[2m21:22:47[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/layout/MainLayout.vue[22m
+[2m21:23:26[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/views/admin/AdminRolesView.vue[22m
+[2m21:25:01[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/views/admin/AdminDictView.vue[22m

@@ -1,0 +1,14 @@
+
+> frontend@0.0.0 dev
+> vite --host 127.0.0.1 --port 5173
+
+
+  [32m[1mVITE[22m v5.4.19[39m  [2mready in [0m[1m1604[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m17:11:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/admin/AdminAuditsView.vue[22m
+[2m17:11:26[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/router/index.ts[22m
+[2m17:11:31[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/layout/MainLayout.vue[22m
+[2m17:12:01[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/reports/SecurityReportView.vue[22m
+[2m17:12:16[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/reports/DepartmentReportView.vue[22m

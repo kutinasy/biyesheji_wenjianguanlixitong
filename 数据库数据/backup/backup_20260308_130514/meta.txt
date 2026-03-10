@@ -1,0 +1,6 @@
+backupName=backup_20260308_130514
+createdAt=2026-03-08T13:05:14.665174800
+createdBy=1
+includeDb=1
+includeStorage=0
+storageRoot=D:/毕设/数据库数据/storage

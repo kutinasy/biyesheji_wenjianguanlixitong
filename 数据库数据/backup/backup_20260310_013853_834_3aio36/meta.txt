@@ -1,0 +1,7 @@
+backupName=backup_20260310_013853_834_3aio36
+createdAt=2026-03-10T01:38:54.728207900
+createdBy=1
+includeDb=1
+includeStorage=1
+storageRoot=D:/毕设/数据库数据/storage
+remark=

@@ -1,0 +1,105 @@
+[2m15:58:47[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/workflow/ProgressApprovalDetailView.vue" from "src/router/index.ts". Does the file exist?
+[2m15:58:47[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/workflow/ProgressApprovalDetailView.vue" from "src/router/index.ts". Does the file exist?
+[2m15:58:47[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../views/workflow/ProgressApprovalDetailView.vue" from "src/router/index.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/毕设/frontend/src/router/index.ts[39m:18:86
+[33m  15 |        { path: "feedbacks", name: "feedbacks", component: () => import("../views/workflow/FeedbackView.vue"), meta: { permission: "feedback:view" } },
+  16 |        { path: "progress", name: "progress", component: () => import("../views/workflow/ProgressView.vue"), meta: { permission: "report:project" } },
+  17 |        { path: "progress/approval", name: "progress-approval", component: () => import("../views/workflow/ProgressApprovalDetailView.vue"), meta: { permission: "approval:view" } },
+     |                                                                                        ^
+  18 |        { path: "progress/share", name: "progress-share", component: () => import("../views/workflow/ProgressShareDetailView.vue"), meta: { anyPermissions: ["share:apply", "share:review"] } },
+  19 |        { path: "progress/collab", name: "progress-collab", component: () => import("../views/workflow/ProgressCollabDetailView.vue"), meta: { permission: "collab:view" } },[39m
+      at TransformPluginContext._formatError (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49258:41)
+      at TransformPluginContext.error (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49253:16)
+      at normalizeUrl (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64291:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64423:39
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64350:7)
+      at async PluginContainer.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49099:18)
+      at async loadAndTransform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:51977:27)
+      at async viteTransformMiddleware (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:62105:24)
+[2m15:59:14[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/workflow/ProgressApprovalDetailView.vue" from "src/router/index.ts". Does the file exist?
+[2m15:59:14[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/workflow/ProgressApprovalDetailView.vue" from "src/router/index.ts". Does the file exist?
+[2m15:59:14[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../views/workflow/ProgressApprovalDetailView.vue" from "src/router/index.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/毕设/frontend/src/router/index.ts[39m:18:86
+[33m  15 |        { path: "feedbacks", name: "feedbacks", component: () => import("../views/workflow/FeedbackView.vue"), meta: { permission: "feedback:view" } },
+  16 |        { path: "progress", name: "progress", component: () => import("../views/workflow/ProgressView.vue"), meta: { permission: "report:project" } },
+  17 |        { path: "progress/approval", name: "progress-approval", component: () => import("../views/workflow/ProgressApprovalDetailView.vue"), meta: { permission: "approval:view" } },
+     |                                                                                        ^
+  18 |        { path: "progress/share", name: "progress-share", component: () => import("../views/workflow/ProgressShareDetailView.vue"), meta: { anyPermissions: ["share:apply", "share:review"] } },
+  19 |        { path: "progress/collab", name: "progress-collab", component: () => import("../views/workflow/ProgressCollabDetailView.vue"), meta: { permission: "collab:view" } },[39m
+      at TransformPluginContext._formatError (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49258:41)
+      at TransformPluginContext.error (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49253:16)
+      at normalizeUrl (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64291:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64423:39
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64350:7)
+      at async PluginContainer.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49099:18)
+      at async loadAndTransform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:51977:27)
+      at async viteTransformMiddleware (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:62105:24)
+[2m15:59:44[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/workflow/ProgressShareDetailView.vue" from "src/router/index.ts". Does the file exist?
+[2m15:59:44[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/workflow/ProgressShareDetailView.vue" from "src/router/index.ts". Does the file exist?
+[2m15:59:44[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../views/workflow/ProgressShareDetailView.vue" from "src/router/index.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/毕设/frontend/src/router/index.ts[39m:19:80
+[33m  16 |        { path: "progress", name: "progress", component: () => import("../views/workflow/ProgressView.vue"), meta: { permission: "report:project" } },
+  17 |        { path: "progress/approval", name: "progress-approval", component: () => import("../views/workflow/ProgressApprovalDetailView.vue"), meta: { permission: "approval:view" } },
+  18 |        { path: "progress/share", name: "progress-share", component: () => import("../views/workflow/ProgressShareDetailView.vue"), meta: { anyPermissions: ["share:apply", "share:review"] } },
+     |                                                                                  ^
+  19 |        { path: "progress/collab", name: "progress-collab", component: () => import("../views/workflow/ProgressCollabDetailView.vue"), meta: { permission: "collab:view" } },
+  20 |        { path: "progress/feedback", name: "progress-feedback", component: () => import("../views/workflow/ProgressFeedbackDetailView.vue"), meta: { permission: "feedback:view" } },[39m
+      at TransformPluginContext._formatError (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49258:41)
+      at TransformPluginContext.error (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49253:16)
+      at normalizeUrl (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64291:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64423:39
+      at async Promise.all (index 12)
+      at async TransformPluginContext.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64350:7)
+      at async PluginContainer.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49099:18)
+      at async loadAndTransform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:51977:27)
+      at async viteTransformMiddleware (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:62105:24)
+[2m16:00:22[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/workflow/ProgressCollabDetailView.vue" from "src/router/index.ts". Does the file exist?
+[2m16:00:22[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/workflow/ProgressCollabDetailView.vue" from "src/router/index.ts". Does the file exist?
+[2m16:00:22[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../views/workflow/ProgressCollabDetailView.vue" from "src/router/index.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/毕设/frontend/src/router/index.ts[39m:20:82
+[33m  17 |        { path: "progress/approval", name: "progress-approval", component: () => import("../views/workflow/ProgressApprovalDetailView.vue"), meta: { permission: "approval:view" } },
+  18 |        { path: "progress/share", name: "progress-share", component: () => import("../views/workflow/ProgressShareDetailView.vue"), meta: { anyPermissions: ["share:apply", "share:review"] } },
+  19 |        { path: "progress/collab", name: "progress-collab", component: () => import("../views/workflow/ProgressCollabDetailView.vue"), meta: { permission: "collab:view" } },
+     |                                                                                    ^
+  20 |        { path: "progress/feedback", name: "progress-feedback", component: () => import("../views/workflow/ProgressFeedbackDetailView.vue"), meta: { permission: "feedback:view" } },
+  21 |        { path: "reports/department", name: "report-department", component: () => import("../views/reports/DepartmentReportView.vue"), meta: { permission: "report:department" } },[39m
+      at TransformPluginContext._formatError (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49258:41)
+      at TransformPluginContext.error (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49253:16)
+      at normalizeUrl (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64291:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64423:39
+      at async Promise.all (index 13)
+      at async TransformPluginContext.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64350:7)
+      at async PluginContainer.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49099:18)
+      at async loadAndTransform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:51977:27)
+      at async viteTransformMiddleware (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:62105:24)
+[2m16:01:03[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/workflow/ProgressFeedbackDetailView.vue" from "src/router/index.ts". Does the file exist?
+[2m16:01:03[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/workflow/ProgressFeedbackDetailView.vue" from "src/router/index.ts". Does the file exist?
+[2m16:01:03[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../views/workflow/ProgressFeedbackDetailView.vue" from "src/router/index.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/毕设/frontend/src/router/index.ts[39m:21:86
+[33m  18 |        { path: "progress/share", name: "progress-share", component: () => import("../views/workflow/ProgressShareDetailView.vue"), meta: { anyPermissions: ["share:apply", "share:review"] } },
+  19 |        { path: "progress/collab", name: "progress-collab", component: () => import("../views/workflow/ProgressCollabDetailView.vue"), meta: { permission: "collab:view" } },
+  20 |        { path: "progress/feedback", name: "progress-feedback", component: () => import("../views/workflow/ProgressFeedbackDetailView.vue"), meta: { permission: "feedback:view" } },
+     |                                                                                        ^
+  21 |        { path: "reports/department", name: "report-department", component: () => import("../views/reports/DepartmentReportView.vue"), meta: { permission: "report:department" } },
+  22 |        { path: "reports/project", name: "report-project", component: () => import("../views/reports/ProjectReportView.vue"), meta: { permission: "report:project" } },[39m
+      at TransformPluginContext._formatError (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49258:41)
+      at TransformPluginContext.error (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49253:16)
+      at normalizeUrl (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64291:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64423:39
+      at async Promise.all (index 14)
+      at async TransformPluginContext.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64350:7)
+      at async PluginContainer.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49099:18)
+      at async loadAndTransform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:51977:27)
+      at async viteTransformMiddleware (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:62105:24)

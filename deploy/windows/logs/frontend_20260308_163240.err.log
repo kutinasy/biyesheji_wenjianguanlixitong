@@ -1,0 +1,12 @@
+[2m16:32:43[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/v1/auth/me[39m
+Error: connect ECONNREFUSED 127.0.0.1:8080
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)
+[2m16:32:43[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/v1/auth/refresh[39m
+Error: connect ECONNREFUSED 127.0.0.1:8080
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)
+[2m16:32:43[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/v1/auth/logout[39m
+Error: connect ECONNREFUSED 127.0.0.1:8080
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)
+[2m16:32:43[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/v1/auth/me[39m
+Error: connect ECONNREFUSED 127.0.0.1:8080
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)

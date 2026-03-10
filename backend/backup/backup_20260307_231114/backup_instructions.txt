@@ -1,0 +1,5 @@
+MySQL backup command example:
+mysqldump -u<user> -p<password> tenghui_dms > db_backup.sql
+
+Storage path snapshot source: D:/毕设/backend/storage
+Please zip the storage folder as needed for offsite backup.

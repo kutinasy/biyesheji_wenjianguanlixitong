@@ -1,0 +1,14 @@
+﻿<service>
+  <id>tenghui-dms-backend</id>
+  <name>Tenghui DMS Backend</name>
+  <description>Tenghui Internal Document Management System Backend Service</description>
+  <executable>java</executable>
+  <arguments>-Xms512m -Xmx1024m -jar D:\deploy\backend\backend-0.0.1-SNAPSHOT.jar --spring.profiles.active=prod</arguments>
+  <log mode="roll-by-size">
+    <sizeThreshold>10485760</sizeThreshold>
+    <keepFiles>10</keepFiles>
+  </log>
+  <onfailure action="restart" delay="10 sec"/>
+  <onfailure action="restart" delay="20 sec"/>
+  <onfailure action="none"/>
+</service>

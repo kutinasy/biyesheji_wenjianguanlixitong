@@ -1,0 +1,27 @@
+﻿Self test run at 2026-03-10 18:19:54
+[PASS] deploy/windows/scripts/e2e-smoke.ps1 (exit=0, 2s)
+  preview: SMOKE_OK | uploaded_file_id=512 | share_id=256 | forbidden_check_status=403
+[PASS] docs/big-upload-test.ps1 (exit=0, 1s)
+  preview: {"code":40000,"message":"上传文件超过 200MB 限制","data":null,"traceId":"e046f0e1d7e24f289eeac5d84e6ae425"} | STATUS:413
+[PASS] docs/big-upload-verify.ps1 (exit=0, 1s)
+  preview: powershell.exe : *   Trying 127.0.0.1:8080... | At line:24 char:12 | +     $out = & powershell -ExecutionPolicy Bypass -File $s 2>&1; | +            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ |     + CategoryInfo          : NotSpecified: (*   Trying 127.0.0.1:8080...:String) [], RemoteException |     + FullyQualifiedErrorId : NativeCommandError |   | * Esta
+[PASS] docs/bug-fix-verify.ps1 (exit=0, 1s)
+  preview: refresh_invalid_token=401 | create_user_missing_username=400 | upload_too_big=413
+[PASS] docs/bug-hunt.ps1 (exit=0, 1s)
+  preview: refresh_invalid_token=401 | refresh_with_access_token=401 | create_duplicate_user=409 | create_user_missing_username=400 | upload_disallowed_ext=400 | upload_too_big=413 | share_review_wrong_user=403 | approval_duplicate_first=200 | approval_duplicate_second=409
+[PASS] docs/bug-hunt-round2.ps1 (exit=0, 1s)
+  preview: upload_invalid_project=400 | upload_invalid_category=400 | share_invalid_reviewer=400 | collab_invalid_target_user=400 | collab_invalid_project=400 | feedback_invalid_project=400 | feedback_invalid_file=400 | create_user_empty_password=400
+[PASS] docs/bug-hunt-round2-verify.ps1 (exit=0, 1s)
+  preview: upload_invalid_project=400 | upload_invalid_category=400 | share_invalid_reviewer=400 | collab_invalid_target_user=400 | collab_invalid_project=400 | feedback_invalid_project=400 | feedback_invalid_file=400
+[PASS] docs/concurrency-approval.ps1 (exit=0, 1s)
+  preview: JOB1:200:APPROVED | JOB2:409 | FINAL_STATUS:APPROVED
+[PASS] docs/concurrency-approval-burst.ps1 (exit=0, 2s)
+  preview: JOB1:200:APPROVED | JOB2:409 | JOB3:409 | JOB4:409 | JOB5:409 | JOB6:409 | JOB7:409 | JOB8:409 | JOB9:409 | JOB10:409
+[PASS] docs/invalid-fk-test.ps1 (exit=0, 1s)
+  preview: invalid_roleId=400:{"code":40000,"message":"角色不存在","data":null,"traceId":"d8c41b57484e4dfb8e9f6a518fd2bce2"} | invalid_departmentId=400:{"code":40000,"message":"部门不存在","data":null,"traceId":"132fe40ede0c40f5bab4dc5ffb2c0275"}
+[PASS] docs/perf-reports-burst.ps1 (exit=0, 14s)
+  preview: http://127.0.0.1:8080/api/v1/reports/department ok=40/40 avg=170.07ms p95=192.1ms | http://127.0.0.1:8080/api/v1/reports/project ok=40/40 avg=164.94ms p95=188.44ms | http://127.0.0.1:8080/api/v1/reports/security ok=40/40 avg=157.65ms p95=174.93ms
+[PASS] docs/perf-search.ps1 (exit=0, 5s)
+  preview: search_with_name avg=14.28ms p95=34.73ms max=39.83ms | search_no_filter avg=23.77ms p95=44.64ms max=65.14ms
+[PASS] docs/upload-invalid-raw.ps1 (exit=0, 1s)
+  preview: ---RAW1--- | {"code":40000,"message":"Project does not exist","data":null,"traceId":"fb21e3b16d674c83b17bfc34653c4341"} | STATUS:400 | ---RAW2--- | {"code":40000,"message":"Category does not exist","data":null,"traceId":"4699b8ad6f7d43cb805b23671e400d0a"} | STATUS:400

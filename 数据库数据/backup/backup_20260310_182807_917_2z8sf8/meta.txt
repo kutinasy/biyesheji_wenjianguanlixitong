@@ -1,0 +1,7 @@
+backupName=backup_20260310_182807_917_2z8sf8
+createdAt=2026-03-10T18:28:08.212661800
+createdBy=1
+includeDb=1
+includeStorage=0
+storageRoot=D:/毕设/数据库数据/storage
+remark=selftest backup

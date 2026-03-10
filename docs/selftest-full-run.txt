@@ -1,0 +1,33 @@
+﻿Full selftest run at 2026-03-10 18:28:09
+[PASS] Auth/login-roles (anon) :: count=5
+[PASS] Auth/login 5 roles :: all logins ok
+[PASS] Auth/me + refresh + logout :: me=admin01
+[PASS] Auth/profile update (no-op) :: displayName=æ¼ç¤ºç¨æ·1
+[PASS] Options/projects+categories+departments+users :: projects=10, users=25, leaderUserId=11
+[PASS] Admin/roles+permissions+users list :: roles=5, perms=28
+[PASS] Admin/role-permissions get+put (no-op) :: permissionIds=10
+[PASS] Admin/create+update department :: deptId=16
+[PASS] Admin/create+update project :: projectId=16
+[PASS] Admin/create+update+status+reset user :: userId=32, username=selftest_1773138485
+[PASS] Auth/change-password (temp user) :: password changed and relogin ok
+[PASS] Files/upload + batch-upload :: fileId=514, batchCount=2
+[PASS] Files/detail+search+tags+versions :: versions=1
+[PASS] Files/update version + version download :: latestVersionNo=2
+[PASS] Files/preview + download :: preview=200, download=200
+[PASS] Files/lock+unlock (leader) :: lock/unlock ok
+[FAIL] Files/top+mark (dept) :: 远程服务器返回错误: (403) 已禁止。
+[PASS] Files/lock-request + approval approve :: taskId=256
+[PASS] Files/unlock-request + approval approve :: taskId=257
+[PASS] Files/delete-request + approval reject :: taskId=258
+[PASS] Approvals/tasks list :: records=10
+[PASS] Files/delete endpoint (separate file) :: deletedFileId=517
+[PASS] Shares/reviewers+apply+list+review :: shareId=258
+[PASS] Collabs/create+list+process :: collabId=128
+[PASS] Feedbacks/create+list+process :: feedbackId=64
+[PASS] Reports/department+project+security+progress :: all reports ok
+[PASS] Audits/operations+downloads+logins :: operations=10
+[PASS] Ops/storage usage + backup create/records/remark :: backupName=backup_20260310_182807_917_2z8sf8
+[PASS] Cleanup temp user/project/department :: cleanup ok
+[PASS] Ops/backup restore (db only) :: restored=backup_20260310_182807_917_2z8sf8
+SUMMARY PASS=29 FAIL=
+[PASS] Files/top+mark (dept scoped project) :: fileId=519 projectId=6 top=0 mark=0

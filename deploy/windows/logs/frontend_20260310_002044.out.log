@@ -1,0 +1,21 @@
+
+> frontend@0.0.0 dev
+> vite --host 127.0.0.1 --port 5173
+
+
+  [32m[1mVITE[22m v5.4.19[39m  [2mready in [0m[1m1767[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m00:44:59[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/workflow/ShareView.vue[22m
+[2m00:51:31[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/workflow/ShareView.vue[22m
+[2m01:10:33[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/reports/ProjectReportView.vue[22m
+[2m01:11:05[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/reports/ProjectReportView.vue[22m
+[2m01:14:58[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/files/FileCenterView.vue[22m
+[2m01:31:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/style.css[22m
+[2m01:32:15[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/admin/AdminUsersView.vue[22m
+[2m01:32:32[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/admin/AdminRolesView.vue[22m
+[2m01:33:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/admin/AdminDictView.vue[22m
+[2m01:33:32[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/admin/AdminAuditsView.vue[22m
+[2m01:33:50[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/views/admin/AdminOpsView.vue[22m
+[2m01:34:40[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/style.css[22m

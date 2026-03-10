@@ -1,0 +1,76 @@
+[2m16:37:03[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/v1/auth/me[39m
+Error: connect ECONNREFUSED 127.0.0.1:8080
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)
+[2m16:37:03[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/v1/auth/refresh[39m
+Error: connect ECONNREFUSED 127.0.0.1:8080
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)
+[2m16:37:03[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/v1/auth/logout[39m
+Error: connect ECONNREFUSED 127.0.0.1:8080
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)
+[2m16:37:03[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/v1/auth/me[39m
+Error: connect ECONNREFUSED 127.0.0.1:8080
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)
+[2m21:22:34[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/admin/AdminRolesView.vue" from "src/router/index.ts". Does the file exist?
+[2m21:22:34[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/admin/AdminRolesView.vue" from "src/router/index.ts". Does the file exist?
+[2m21:22:35[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../views/admin/AdminRolesView.vue" from "src/router/index.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/毕设/frontend/src/router/index.ts[39m:27:74
+[33m  24 |        { path: "profile", name: "profile", component: () => import("../views/ProfileView.vue") },
+  25 |        { path: "admin/users", name: "admin-users", component: () => import("../views/admin/AdminUsersView.vue"), meta: { permission: "admin:user:manage" } },
+  26 |        { path: "admin/roles", name: "admin-roles", component: () => import("../views/admin/AdminRolesView.vue"), meta: { permission: "admin:role:manage" } },
+     |                                                                            ^
+  27 |        { path: "admin/dicts", name: "admin-dicts", component: () => import("../views/admin/AdminDictView.vue"), meta: { permission: "admin:dict:manage" } },
+  28 |        { path: "admin/audits", name: "admin-audits", component: () => import("../views/admin/AdminAuditsView.vue"), meta: { permission: "audit:operation:view" } },[39m
+      at TransformPluginContext._formatError (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49258:41)
+      at TransformPluginContext.error (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49253:16)
+      at normalizeUrl (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64291:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64423:39
+      at async Promise.all (index 20)
+      at async TransformPluginContext.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64350:7)
+      at async PluginContainer.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49099:18)
+      at async loadAndTransform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:51977:27)
+      at async viteTransformMiddleware (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:62105:24)
+[2m21:22:47[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/admin/AdminRolesView.vue" from "src/router/index.ts". Does the file exist?
+[2m21:22:47[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/admin/AdminRolesView.vue" from "src/router/index.ts". Does the file exist?
+[2m21:22:47[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../views/admin/AdminRolesView.vue" from "src/router/index.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/毕设/frontend/src/router/index.ts[39m:27:74
+[33m  24 |        { path: "profile", name: "profile", component: () => import("../views/ProfileView.vue") },
+  25 |        { path: "admin/users", name: "admin-users", component: () => import("../views/admin/AdminUsersView.vue"), meta: { permission: "admin:user:manage" } },
+  26 |        { path: "admin/roles", name: "admin-roles", component: () => import("../views/admin/AdminRolesView.vue"), meta: { permission: "admin:role:manage" } },
+     |                                                                            ^
+  27 |        { path: "admin/dicts", name: "admin-dicts", component: () => import("../views/admin/AdminDictView.vue"), meta: { permission: "admin:dict:manage" } },
+  28 |        { path: "admin/audits", name: "admin-audits", component: () => import("../views/admin/AdminAuditsView.vue"), meta: { permission: "audit:operation:view" } },[39m
+      at TransformPluginContext._formatError (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49258:41)
+      at TransformPluginContext.error (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49253:16)
+      at normalizeUrl (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64291:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64423:39
+      at async Promise.all (index 20)
+      at async TransformPluginContext.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64350:7)
+      at async PluginContainer.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49099:18)
+      at async loadAndTransform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:51977:27)
+      at async viteTransformMiddleware (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:62105:24)
+[2m21:23:27[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/admin/AdminDictView.vue" from "src/router/index.ts". Does the file exist?
+[2m21:23:27[22m [31m[1m[vite][22m[39m Pre-transform error: Failed to resolve import "../views/admin/AdminDictView.vue" from "src/router/index.ts". Does the file exist?
+[2m21:23:27[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "../views/admin/AdminDictView.vue" from "src/router/index.ts". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mD:/毕设/frontend/src/router/index.ts[39m:28:74
+[33m  25 |        { path: "admin/users", name: "admin-users", component: () => import("../views/admin/AdminUsersView.vue"), meta: { permission: "admin:user:manage" } },
+  26 |        { path: "admin/roles", name: "admin-roles", component: () => import("../views/admin/AdminRolesView.vue"), meta: { permission: "admin:role:manage" } },
+  27 |        { path: "admin/dicts", name: "admin-dicts", component: () => import("../views/admin/AdminDictView.vue"), meta: { permission: "admin:dict:manage" } },
+     |                                                                            ^
+  28 |        { path: "admin/audits", name: "admin-audits", component: () => import("../views/admin/AdminAuditsView.vue"), meta: { permission: "audit:operation:view" } },
+  29 |        { path: "admin/ops", name: "admin-ops", component: () => import("../views/admin/AdminOpsView.vue"), meta: { permission: "admin:backup:execute" } },[39m
+      at TransformPluginContext._formatError (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49258:41)
+      at TransformPluginContext.error (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49253:16)
+      at normalizeUrl (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64291:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+      at async file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64423:39
+      at async Promise.all (index 21)
+      at async TransformPluginContext.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:64350:7)
+      at async PluginContainer.transform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:49099:18)
+      at async loadAndTransform (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:51977:27)
+      at async viteTransformMiddleware (file:///D:/%E6%AF%95%E8%AE%BE/frontend/node_modules/vite/dist/node/chunks/dep-C6uTJdX2.js:62105:24)
+^C

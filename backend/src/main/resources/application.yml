@@ -1,0 +1,41 @@
+spring:
+  application:
+    name: tenghui-dms-backend
+  profiles:
+    active: dev
+  servlet:
+    multipart:
+      max-file-size: 200MB
+      max-request-size: 200MB
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+
+server:
+  port: 8080
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      id-type: auto
+
+jwt:
+  issuer: tenghui-dms
+  secret: replace-with-a-very-long-256-bit-secret-key-string
+  access-expire-minutes: 120
+  refresh-expire-days: 7
+
+storage:
+  root-path: D:/姣曡/backend/storage
+  allowed-extensions: pdf,png,jpg,jpeg,gif,bmp,webp,doc,docx,xls,xlsx,ppt,pptx,txt,zip,rar
+
+backup:
+  root-path: D:/姣曡/backend/backup
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
